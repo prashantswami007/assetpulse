@@ -1,32 +1,31 @@
-# React + TypeScript + Vite
+# AssetPulse
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Digital Asset Performance Management dashboard by L&T CarbonLite Solutions. AssetPulse provides a modular React + TypeScript UI for monitoring equipment health, alerts, maintenance timelines, and fleet analytics.
 
-Currently, two official plugins are available:
+## Key features
+- Dashboard with KPIs, alerts, and trends
+- Asset detail view with telemetry, degradation contributors, and maintenance advisor
+- Fleet overview and report catalog
+- Component-based UI for easy extension and backend integration
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech stack
+- Vite
+- React + TypeScript
+- CSS (global) and component-level styling
+- Local mock data for telemetry, assets, and alerts
 
-## React Compiler
+## Repo structure (high level)
+- src/
+  - components/ — feature and UI components
+  - pages/ — route pages
+  - data/ — mock data and generators
+  - services/, hooks/, lib/, store/, types/ — utilities and app logic
+- public/ — static assets
+- index.html, vite.config.ts, package.json
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Getting started (local)
+Prerequisites: Node.js (16+), npm
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
-
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Install dependencies:
+```bash
+npm install
